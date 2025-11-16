@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Login - Sensor Monitor</title>
+	<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+	<main class="auth-container">
+		<div class="auth-card">
+			<div class="brand-inline">
+				<span class="logo">🌡️</span>
+				<h1>Sensor Monitor</h1>
+			</div>
+			<p class="muted">Masuk untuk melihat data realtime.</p>
+			<form id="loginForm" class="form">
+				<label>
+					<span>Email</span>
+					<input type="email" id="email" required placeholder="you@example.com">
+				</label>
+				<label>
+					<span>Password</span>
+					<input type="password" id="password" required placeholder="••••••••">
+				</label>
+				<button class="btn btn-primary" type="submit">Masuk</button>
+			</form>
+			<div class="row">
+				<button id="registerBtn" class="btn btn-quiet small">Daftar akun baru</button>
+				<button id="resetBtn" class="btn btn-quiet small">Lupa password</button>
+			</div>
+			<hr style="border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 16px 0;">
+			<button id="googleBtn" class="btn" style="width: 100%;">Masuk dengan Google</button>
+			<div id="authMsg" class="msg"></div>
+		</div>
+	</main>
+	<script type="module" src="./scripts/auth.js"></script>
+	</body>
+	</html>
+
+

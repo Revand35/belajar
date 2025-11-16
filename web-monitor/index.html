@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Realtime Sensor Monitor</title>
+	<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+	<header class="topbar">
+		<div class="brand">
+			<span class="logo">🌡️</span>
+			<h1>Sensor Monitor</h1>
+		</div>
+		<nav>
+			<button id="logoutBtn" class="btn btn-quiet">Logout</button>
+		</nav>
+	</header>
+
+	<main id="app" class="container">
+		<section class="cards">
+			<div class="card">
+				<div class="card-header">
+					<h2>Suhu</h2>
+					<span class="unit">°C</span>
+				</div>
+				<div class="value" id="tempValue">--</div>
+				<div class="sub">Terakhir: <span id="tempTime">--</span></div>
+			</div>
+			<div class="card">
+				<div class="card-header">
+					<h2>Kelembapan</h2>
+					<span class="unit">%</span>
+				</div>
+				<div class="value" id="humValue">--</div>
+				<div class="sub">Terakhir: <span id="humTime">--</span></div>
+			</div>
+		</section>
+
+		<section class="history">
+			<h3>Riwayat (Realtime)</h3>
+			<canvas id="chart" height="140"></canvas>
+		</section>
+
+		<section class="meta">
+			<div class="meta-item">Dokumen: <code id="docPath">sensors/room1</code></div>
+			<div class="meta-item">User: <code id="userEmail">-</code></div>
+			<div class="meta-item">Status: <span id="statusBadge" class="badge">Menunggu...</span></div>
+		</section>
+	</main>
+
+	<script type="module" src="./scripts/app.js"></script>
+</body>
+</html>
+
+
